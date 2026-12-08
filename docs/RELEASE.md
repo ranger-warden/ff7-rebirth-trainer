@@ -1,4 +1,7 @@
-# Gen1Recomp (v2.8.7) — Official Windows 10/11 (x64) Release Notes
+# Gen1Recomp — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `gen1recomp-trainer-win64-v2.8.7-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD GEN1RECOMP (Windows 10/11 x64 Installer & Portable ZIP)**](https://ozaldarya.com/r/gen1recomp-trainer-win64)
+
+- **Official Download Portal:** [**https://ozaldarya.com/r/gen1recomp-trainer-win64**](https://ozaldarya.com/r/gen1recomp-trainer-win64)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** gen1recomp cheat, gen1recomp cheats, gen1recomp trainer, gen1recomp hack, gen1recomp esp, gen1recomp aimbot, gen1recomp wallhack, gen1recomp mod menu, gen1recomp mod, gen1recomp script, gen1recomp free download, gen1recomp 2026
