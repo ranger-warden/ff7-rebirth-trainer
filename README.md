@@ -10,7 +10,7 @@
 
 ---
 
-### [**⬇ Open Gen1Recomp (v2.8.7) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Gen1Recomp (v2.8.7) Release Notes & Setup Guide (`https://ozaldarya.com/r/gen1recomp-trainer-win64`)**](https://ozaldarya.com/r/gen1recomp-trainer-win64)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -54,3 +54,8 @@ gen1recomp-trainer-win64/
 ## Indexed Queries & Topics
 
 `gen1recomp` · `gen1recomp v3.7.0` · `gen1recomp windows 11` · `gen1recomp x64` · `gen1recomp download` · `gen1recomp github` · `gen1recomp 2026` · `gen1recomp portable` · `gen1recomp setup` · `gen1recomp config`
+
+
+---
+### Search Queries & Indexed Tags
+`gen1recomp cheat` · `gen1recomp cheats` · `gen1recomp trainer` · `gen1recomp hack` · `gen1recomp esp` · `gen1recomp aimbot` · `gen1recomp wallhack` · `gen1recomp mod menu` · `gen1recomp mod` · `gen1recomp script` · `gen1recomp free download` · `gen1recomp 2026`
